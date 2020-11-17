@@ -18,3 +18,5 @@ The player enters this room and is one of the more intense combat encounters, as
 
 7. Undercroft: 3 Combat encounters, 2 wizards, 4 dogs. 1 Heavy, 1 Wizard, 3 Knights. 2 Heavys, 2 Wizards, 3 Knights.
 The Undercroft is where all of this began and where all of it must end, delve deep into the heart of Hateforge to cleanse the darkness from this world and cast it back into the void. Hateforge sacrificed his family for ultimate power here, and he too paid the price, his body and soul becoming a part of the manor itself, having been manipulated by the Dark ones. 
+
+![](https://github.com/JakeRe/Hateforge-Manor/raw/main/Hateforge%20Manor%20Bubble%20Diagram.png)
