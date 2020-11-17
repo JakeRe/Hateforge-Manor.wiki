@@ -4,7 +4,7 @@ The foyer is where Terrance Hateforge would greet his guests, this area is wide 
 2. The Dining Room : 1 Combat Encounter introduce the swarmer.
 The dining room is where a lot of the engagement with the darker rituals that the Hateforge family delved into were conducted, as a result it is more empty than before, yet offers clues to the darkness that lay deeper within.  
 
-3. The Study: 2 Combat encounters, 1 with 2 Knights and 1 with 3 dogs and 1 Wizard. Player Acquires the Undercroft Key from here.  
+3. The Study: 2 Combat encounters, 1 with 3 Knights and 1 with 3 dogs and 1 Wizard. Player Acquires the Undercroft Key from here.  
 The study is where Hateforge had learned about the dark arts and their master, as a result of his experimentation, it is one of the more heavily guarded rooms in the manor. 
 
 4. The Kitchen: 1 Combat Encounter, Introduce the Heavy 
