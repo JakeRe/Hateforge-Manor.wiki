@@ -1,3 +1,3 @@
 # Encounter Walkthrough 1: The Study
 
-#Encounter Walkthrough 2: 
+# Encounter Walkthrough 2: 
