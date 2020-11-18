@@ -7,7 +7,7 @@ The dining room is where a lot of the engagement with the darker rituals that th
 3. The Study: 2 Combat encounters, 1 with 3 Knights and 1 with 3 dogs and 1 Wizard. Player Acquires the Undercroft Key from here.  
 The study is where Hateforge had learned about the dark arts and their master, as a result of his experimentation, it is one of the more heavily guarded rooms in the manor. 
 
-4. The Kitchen: 1 Combat Encounter, Introduce the Heavy 
+4. The Kitchen: 2 Combat Encounters, Introduce the Heavy, 3 Swarmers
 One Combat encounter: The doorway seals behind the player and they have to fight an Ogre in close quarters. This room was where the Hateforge family would have their chiefs cook for both them and their guests, when the family began to delve into darker arts, the kitchen was also a place where they would bless their meals of other humans, particularly the homeless and lower class. Player Acquires the Ballroom Key in the Kitchen Freezer
 
 5. Master Bedroom: 2 Combat encounters. 1 Wizard, introducing the wizard. 3 Knights and 2 dogs. Acquisition of the Study Key. 
