@@ -9,4 +9,6 @@
      * The player will have the option to look for and find a button to open the display case holding the armor.
 7. The player looks around for a way out, when they find a button next to a book case that opens to reveal an elevator that leads them into the freezer of the kitchen and into the kitchen itself. 
 
+![](https://github.com/JakeRe/Hateforge-Manor/blob/main/topDown1.png)
+
 # Encounter Walkthrough 2: 
