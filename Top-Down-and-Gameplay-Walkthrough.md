@@ -11,4 +11,19 @@
 
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/topDown1.png)
 
-# Encounter Walkthrough 2: 
+# Encounter Walkthrough 2: The Kitchen
+## Top Down
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+    * 8a
+    * 8b
+9.
+10.
+
+![](https://github.com/JakeRe/Hateforge-Manor/blob/main/TopDown2.png)
