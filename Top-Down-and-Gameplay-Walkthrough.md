@@ -18,7 +18,7 @@
 3. The player moves to push the button which attracts the attention of the heavy enemy in the area and the player begins to fight. The player can use the massive stove island as a means to break up the distance between the heavy and them and use the cover down the hallway as a means to evade the grenade attack. 
 4. The player claims the Super Nailgun from the stove island locked behind a descended bar arrangement, while also spotting a long hallway which leads to a key. 
 5. As the player goes to get the key, they fall through the floor and into a large grease trap.
-6. Four swarmers rush their way toward them as they come around the corner, giving the player an opportunity to play with their new weapon.
+6. Four swarmer Zombies rush their way toward them as they come around the corner, giving the player an opportunity to play with their new weapon.
 7. The player approaches a button that opens leading back into the kitchen. 
 8. The player spots a button after leaving the level and heads to go get the key. 
     * 8a the player pushes the button and watches as a pantry shelf moves off to the left. 
