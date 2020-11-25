@@ -28,3 +28,6 @@ Tall: 58 Qu
 ## How long is a long hallway / big room?
 512 Qu
 
+Video: 
+![https://youtu.be/6peRlhFiG0M](https://github.com/JakeRe/Hateforge-Manor/blob/main/thumbnail1.png)
+
