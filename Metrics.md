@@ -7,7 +7,8 @@ Tall: 58 Qu
 144 Qu
 ## How wide are doorways?
 64 Qu
-What is the height and width of standard cover?
+## What is the height and width of standard cover?
+80 Qu x 56 Qu
 ## How tall is a standard jump up?
 32 qu
 ## How far is a standard jump forward (should feel natural and easy)
