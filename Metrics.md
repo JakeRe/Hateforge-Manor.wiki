@@ -29,5 +29,5 @@ Tall: 58 Qu
 512 Qu
 
 Video: 
-![https://youtu.be/6peRlhFiG0M](https://github.com/JakeRe/Hateforge-Manor/blob/main/thumbnail1.png)
+![https://youtu.be/6peRlhFiG0M](https://github.com/JakeRe/Hateforge-Manor/blob/main/thumbnail1.png)(https://youtu.be/6peRlhFiG0M)
 
