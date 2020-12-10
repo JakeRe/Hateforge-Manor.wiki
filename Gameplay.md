@@ -9,3 +9,5 @@ Where the particles are impacting is where the secret used to be.
 
 What I had changed for the final encounter space was a lot, the first being the way that the room is set up. Based on some feedback from a player they suggested that I add more cover to the space and extend the columns to the ceiling. I thought that it was a good idea, in also I added some more pick ups and an additional floor for them to climb up to for some verticality to make the combat a bit more interesting. 
 
+[![]()](https://www.youtube.com/watch?v=BEUQdN9P85c)
+
