@@ -5,9 +5,10 @@ For the most part, I stuck to the ideas that I had laid out on the sketches that
 Something that I was particularly proud of was the Study combat encounter. In which the player picks up a key and picking up the key causes them to be introduced to a new enemy: the wizard as well as the dogs. It took me a bit to understand how to use the info_teleporters and turning an entity into a trigger but getting that to work was another concept I used to deploy a heavy after a key was collected from another area on the map. After doing this adjustment with the monsters and spawning them in, I learned of an issue: the secret in the Study area hindered combat. So, I elected to remove it but keep the pick up from the secret in the room for the player.
 
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/Snapshot_19.png)
+
 Where the particles are impacting is where the secret used to be.
 
-What I had changed for the final encounter space was a lot, the first being the way that the room is set up. Based on some feedback from a player they suggested that I add more cover to the space and extend the columns to the ceiling. I thought that it was a good idea, in also I added some more pick ups and an additional floor for them to climb up to for some verticality to make the combat a bit more interesting. 
+What I had changed for the final encounter space was a lot, the first being the way that the room is set up. Based on some feedback from a player they suggested that I add more cover to the space and extend the columns to the ceiling. I thought that it was a good idea, in also I added some more pick ups and an additional floor for them to climb up to for some verticality to make the combat a bit more interesting. These also had the side effect of making the space feel large, but not empty, which was a problem that the original design had.
 
 [![](https://github.com/JakeRe/Hateforge-Manor/blob/main/Thumbnail.png)](https://youtu.be/wCHl3rm40p8)
 
