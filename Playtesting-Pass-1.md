@@ -8,6 +8,7 @@ Play Test Date: 12/10/2020
 The feedback after the first playtest that was conducted using three individuals with some moderate experience in Quake. The individuals were asked to complete the level and I observed them as they commented on their decisions. The initial feedback was positive across the board with the exception of one particular field, that being the amount of ammo that the player gets as they move through the level. This is something that can be fixed by adding some more ammo packs throughout the space. The second issue was one that would require a bit more effort but could still be handled within a reasonable timeframe, as it would just be adding a teleporter and a new monster closet outside of the map. The issue of texture overlap is just with the doorways so that will take no time at all to adjust. 
 
 The questions asked for each category is the following: 
+
 Layout - the map included landmarks and good flow; platforming and paths were appropriately designed. I understood where to go next. There was appropriate cover and the layout supported well designed enemy encounters.
 
 Pacing - The level featured rising and falling action with clear "wow" or climactic moments. The difficulty scaled well with no spikes. Enemies and ideas were introduced one at a time and later layered together. Level includes verticality and lighting variety. Ammo, health, weapons, and other pickups were distributed to support good pacing.
