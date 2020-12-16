@@ -3,6 +3,10 @@ After finishing up the graybox for this level I had started to look for a WAD th
 
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/QuakeSpasm%200.93.2%2012_16_2020%209_53_33%20AM.png)
 
+![](https://github.com/JakeRe/Hateforge-Manor/blob/main/QuakeSpasm%200.93.2%2012_16_2020%209_55_04%20AM.png)
+
 As for how I wanted to light the map, I wanted to mansion areas such as the foyer and study to be decently bright, however not so much to suggest that the room is fully lit. There's a bit of shadow introduced in order to make the map seem a bit darker and add to the eeriness that I had wanted to establish. As for the hidden areas, I wanted them to seem more sinister than the mansion's rooms. What I had done in return was make the color of the lighting in each of the hidden rooms a green color, adding to the idea that they're a lot cooler and more moist. The green lighting also brings out the moss in the textures. The way that I went about lighting the map was simple: I did it room by room. I wanted to make sure that the lighting for each space was where I wanted it to be before moving onto the others. As a result it makes sure that each room is well lit and I don't have to go back and adjust as much or in larger quantities.  
 
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/QuakeSpasm%200.93.2%2012_16_2020%209_54_19%20AM.png)
+
+![](https://github.com/JakeRe/Hateforge-Manor/blob/main/QuakeSpasm%200.93.2%2012_16_2020%209_54_35%20AM.png)
