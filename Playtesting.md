@@ -30,4 +30,9 @@ Additional Comments:
 
 The data compared to last weeks is an improvement across the board. The questions that were asked were the same as they were the previous week. However the data was an increase even with an additional playtester. In terms of what I may need to adjust is just these small things as addressed by one of my other playtesters. 
 
+* There were sometimes when I couldn't really figure out where to go after picking up a key. However, the immersion and details were really good, so it was hard to get lost.
+* I really love how your interactions play out
+* incredible detail and furniture!
+* I would say all you really have to work on in this point is ironing out the little details like the occasional clipping door or what have you. Other than that, I think what you have here is a really solid map that absolutely lives up to its haunted mansion theme.
+
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/Feedback%20for%20Hateforge%20Manor%20Test%202.png)
