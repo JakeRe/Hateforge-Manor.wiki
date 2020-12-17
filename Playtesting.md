@@ -23,3 +23,6 @@ Additional Comments:
 "Other than the doors clipping, the map is pretty great. I can't wait to see it with details. Perhaps in the last room stagger the spawning of enemies?"
 
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/Feedback%20for%20Hateforge%20Manor%20Playtest%201.png)
+
+
+## Playtesting Round 2 12/17/2020
