@@ -28,7 +28,7 @@ Additional Comments:
 ## Playtesting Round 2 12/17/2020
 * Most prominent issues are primarily aesthetic, such as stairs not being flush with the wall, and buttons not moving into spaces. 
 
-The data compared to last weeks is an improvement across the board. The questions that were asked were the same as they were the previous week. However the data was an increase even with an additional playtester. In terms of what I may need to adjust is just these small things as addressed by one of my other playtesters. 
+The data compared to last weeks is an improvement across the board. The questions that were asked were the same as they were the previous week. However the data was an increase even with an additional playtester. In terms of what I may need to adjust is just these small things as addressed by one of my other playtesters. What the intent of this test was to compare the last weeks testing data to this week, and see if adding the textures, lighting and iteration on previous feedback would improve player reception. With that in mind, I kept the same questions from the previous form, and kept the ranking system the same. The engagement rating however, is a 1-5 rating as opposed to a 1-10. The reason that I had done this was because engagement I saw as being more of a hardlined stance than the other aspects of the maps design. In comparing these results together, I found that the map had significantly improved. 
 
 * There were sometimes when I couldn't really figure out where to go after picking up a key. However, the immersion and details were really good, so it was hard to get lost.
 * I really love how your interactions play out
