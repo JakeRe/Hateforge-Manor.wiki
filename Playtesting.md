@@ -26,3 +26,8 @@ Additional Comments:
 
 
 ## Playtesting Round 2 12/17/2020
+* Most prominent issues are primarily aesthetic, such as stairs not being flush with the wall, and buttons not moving into spaces. 
+
+The data compared to last weeks is an improvement across the board. The questions that were asked were the same as they were the previous week. However the data was an increase even with an additional playtester. In terms of what I may need to adjust is just these small things as addressed by one of my other playtesters. 
+
+![](https://github.com/JakeRe/Hateforge-Manor/blob/main/Feedback%20for%20Hateforge%20Manor%20Test%202.png)
