@@ -1,5 +1,5 @@
 # Results
-Play Test Date: 12/10/2020
+## Play Test Date: 12/10/2020
 
 * Most Prominent Issue: Ammo: players were running out of ammo by the time they reached the final encounter. 
 * Second Prominent Issue: Stagger Spawning In Final Encounter: One player was eager to finish the level however had encountered increased difficulty due to the enemies of the final encounter being present in the room all at one time. 
@@ -25,4 +25,4 @@ Additional Comments:
 ![](https://github.com/JakeRe/Hateforge-Manor/blob/main/Feedback%20for%20Hateforge%20Manor%20Playtest%201.png)
 
 
-## Playtesting Round 2 12/17/2020
+##Playtesting Round 2 12/17/2020
